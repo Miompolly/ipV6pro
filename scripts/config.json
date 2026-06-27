@@ -1,0 +1,10 @@
+{
+    "webapp_url": "http://localhost/ipV6pro/public",
+    "discovery_token": "ipv6pro_eve_discover_2024",
+    "interval_seconds": 15,
+    "eve_ng": {
+        "host": "192.168.1.100",
+        "username": "admin",
+        "password": "eve"
+    }
+}

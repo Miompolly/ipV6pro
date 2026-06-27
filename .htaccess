@@ -1,0 +1,14 @@
+Options -Indexes
+RewriteEngine On
+
+# If request is already going to public/, leave it alone
+RewriteCond %{REQUEST_URI} ^/ipV6pro/public/ [NC]
+RewriteRule ^ - [L]
+
+# Redirect everything under /ipV6pro/ to /ipV6pro/public/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php [QSA,L]
+
+# Direct root hit — send to public/
+RewriteRule ^$ public/index.php [QSA,L]

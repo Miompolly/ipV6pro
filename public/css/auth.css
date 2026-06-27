@@ -1,0 +1,247 @@
+/* ============================================
+   AUTH CSS — IPv6Pro (Berry & Lavender Theme)
+   ============================================ */
+
+:root {
+  --bg: #F5F2F5;
+  --card: #FFFFFF;
+  --green: #801A47;
+  --red: #FF3B5C;
+  --blue: #3B82F6;
+  --purple: #8B5CF6;
+  --orange: #F59E0B;
+  --teal: #06B6D4;
+  --text: #1F101B;
+  --muted: #827480;
+  --border: rgba(31, 16, 27, 0.08);
+  --accent: #EAD9E3;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Background */
+.auth-bg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at top left, rgba(234, 217, 227, 0.7) 0%, transparent 40%),
+    radial-gradient(circle at bottom right, rgba(128, 26, 71, 0.06) 0%, transparent 40%),
+    var(--bg);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.18;
+}
+
+.b1 {
+  width: 350px;
+  height: 350px;
+  background: var(--accent);
+  top: 5%;
+  left: 10%;
+}
+
+.b2 {
+  width: 350px;
+  height: 350px;
+  background: var(--green);
+  bottom: 10%;
+  right: 10%;
+}
+
+.grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(128, 26, 71, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(128, 26, 71, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Layout */
+.auth-wrap {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-brand {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+.auth-brand i {
+  color: var(--green);
+}
+
+.auth-brand span {
+  color: var(--green);
+}
+
+/* Glass card */
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 45px;
+  border-radius: 24px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 20px 50px rgba(31, 16, 27, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.auth-card h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.auth-sub {
+  margin-top: 10px;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+/* Form */
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(31, 16, 27, 0.03);
+  border: 1px solid rgba(31, 16, 27, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  transition: 0.3s;
+}
+
+.input-wrap:focus-within {
+  border-color: var(--green);
+  box-shadow: 0 0 20px rgba(128, 26, 71, 0.12);
+  background: #FFFFFF;
+}
+
+.input-wrap i {
+  color: var(--green);
+  font-size: 18px;
+}
+
+.input-wrap input {
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.input-wrap input::placeholder {
+  color: #9E939D;
+}
+
+/* Button */
+.btn-auth {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, var(--green), #9E2B5C);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-auth:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(128, 26, 71, 0.25);
+}
+
+.auth-switch {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.auth-switch a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.demo-creds {
+  margin-top: 20px;
+  text-align: center;
+  padding: 12px;
+  background: rgba(128, 26, 71, 0.06);
+  border-radius: 12px;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Alerts */
+.alert {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.alert-error {
+  background: rgba(255, 59, 92, 0.08);
+  border: 1px solid rgba(255, 59, 92, 0.18);
+  color: #C71E3D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 28px;
+  }
+
+  .auth-card h1 {
+    font-size: 28px;
+  }
+}
